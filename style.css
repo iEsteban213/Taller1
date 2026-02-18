@@ -1,0 +1,139 @@
+/* =======================
+   ESTILOS GENERALES
+======================= */
+body {
+    background-color: #141414;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =======================
+   LOGIN CON IMAGEN
+======================= */
+#loginSection {
+    background-image: url("https://www.teahub.io/photos/full/102-1021869_cine-wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 56px);
+}
+
+/* CONTENEDOR LOGIN */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 56px);
+    padding: 20px;
+}
+
+/* TARJETA LOGIN */
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card h2 {
+    color: #667eea;
+    margin-bottom: 30px;
+}
+
+/* TABS LOGIN / REGISTRO */
+.login-card .nav-tabs {
+    border-bottom: 2px solid #ddd;
+}
+
+.login-card .nav-tabs .nav-link {
+    color: #666;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.login-card .nav-tabs .nav-link:hover,
+.login-card .nav-tabs .nav-link.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+/* CONTENIDO PRINCIPAL */
+#mainContent {
+    background: #f8f9fa;
+    padding-bottom: 40px;
+}
+
+/* NAVBAR */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffc107 !important;
+}
+
+/* INPUTS GENERALES */
+.form-control, .form-select {
+    border-radius: 5px;
+    border: 2px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102,126,234,0.25);
+}
+
+/* TARJETAS PELÍCULAS */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.6);
+}
+
+/* SLIDER */
+.slider-container {
+    position: relative;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.6);
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 2;
+    padding: 0 10px;
+    border-radius: 5px;
+}
+
+.slider-btn.prev { left: 10px; }
+.slider-btn.next { right: 10px; }
+
+/* MODAL DETALLES */
+.modal-content.bg-dark {
+    border-radius: 15px;
+    color: #fff;
+}
+
+.modal-body p, .modal-body span {
+    color: #ddd;
+}
